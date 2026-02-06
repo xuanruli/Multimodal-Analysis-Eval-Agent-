@@ -1,0 +1,13 @@
+node_modules/
+.DS_Store
+*.pyc
+.env
+.env.local
+.next/
+out/
+gcs_service_account.json
+
+data/images/
+data/videos/
+/utils/
+docs/
